@@ -1,6 +1,6 @@
 https://api.football-data.org/v2/competitions/{id}/standings  (Prem = PL)
 
-
+```
 {
   "filters": {},
   "competition": {
@@ -372,4 +372,4 @@ https://api.football-data.org/v2/competitions/{id}/standings  (Prem = PL)
   ]
 }
 
-
+```
